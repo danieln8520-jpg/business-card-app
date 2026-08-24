@@ -111,7 +111,7 @@ export default async function Home() {
           JD
         </div>
         
-        <h1 className="text-2xl font-bold">John Doe</h1>
+        <h1 className="text-2xl font-bold">Daniel N</h1>
         <p className="text-slate-400 mb-6">Full Stack Developer</p>
         
         {/* Action Buttons */}
